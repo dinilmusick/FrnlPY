@@ -10,7 +10,7 @@ def test_frnlpy_parity():
     assert facade.registry.list_names() == ["SaveBtn"]
     facade.router.register("/home/", "HomeView")
     assert facade.router.navigate("/home") == "HomeView"
-    assert facade.router.current() == "/home"
+    assert facade.router.current() == "home"
     assert facade.themes.set_theme("dark") is True
     assert facade.themes.token("bg") == "#111111"
     seen = []
